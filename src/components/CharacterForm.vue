@@ -4,7 +4,7 @@ import { reactive, computed } from 'vue';
 import {
     statistics,
     relations
-} from '../lib/characterFields.js';
+} from '@e12110037/js-npmpackage/character-fields';
 
 const props = defineProps({
     character: {

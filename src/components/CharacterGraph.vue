@@ -8,7 +8,7 @@ import {
 
 import {
     renderGraph
-} from '../lib/character_graph_lib.js';
+} from '@e12110037/js-npmpackage/graph';
 
 const props = defineProps({
     characters: {
