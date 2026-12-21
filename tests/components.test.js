@@ -26,14 +26,14 @@ import {
 
 import {
     renderGraph
-} from '../src/lib/character_graph_lib.js';
+} from '@e12110037/js-npmpackage/graph';
 
 vi.mock('../src/services/apiService.js', () => ({
     checkRules: vi.fn(),
     fight: vi.fn()
 }));
 
-vi.mock('../src/lib/character_graph_lib.js', () => ({
+vi.mock('@e12110037/js-npmpackage/graph', () => ({
     renderGraph: vi.fn()
 }));
 

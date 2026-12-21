@@ -2,7 +2,7 @@
 import { ref } from 'vue';
 
 import { fight } from '../services/apiService.js';
-import { statistics } from '../lib/characterFields.js';
+import { statistics } from '@e12110037/js-npmpackage/character-fields';
 
 const team1 = ref('http://localhost:8080');
 const team2 = ref('http://localhost:8082');

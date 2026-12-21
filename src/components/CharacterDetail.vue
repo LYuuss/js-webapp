@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue';
 import CharacterCard from './CharacterCard.vue';
-import { relations } from '../lib/characterFields.js';
+import { relations } from '@e12110037/js-npmpackage/character-fields';
 
 const props = defineProps({
     character: {
